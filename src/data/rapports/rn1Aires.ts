@@ -92,7 +92,8 @@ ${fig('schema_lineaire.jpg', 'Schéma linéaire des aires de repos', 'Les aires 
 ${fig('plan_type.jpg', "Plan type d'une grande aire", "Schéma de principe d'une grande aire, construite hors de l'emprise concédée. Non à l'échelle.")}
 ${liste([
   "<strong>Une voie de bus hors de la chaussée</strong> : plus personne ne traverse la RN1 pour se soulager.",
-  "<strong>Des étals à la hauteur des fenêtres</strong> (environ 1,7 m) : la vente « à la volée » continue, mais en sécurité et à l'abri, tenue par les vendeuses des villages.",
+  "<strong>Option 1 : un quai à hauteur des fenêtres.</strong> Des étals fixes demanderaient une table par fenêtre. Nous proposons plutôt un quai couvert, surélevé d'environ 1,2 m, le long de la voie des bus. Les vendeuses y marchent avec leurs cuvettes et se trouvent naturellement à la hauteur des fenêtres. Elles passent de fenêtre en fenêtre : un seul quai sert tous les bus, et la vente « à la volée » continue en sécurité.",
+  "<strong>Le supermarché du village</strong>, au sol derrière le quai, pour ceux qui veulent descendre : produits du village, eau, pain, recharge de téléphone.",
   "<strong>Des toilettes séparées pour les femmes et les hommes</strong>, éclairées, nettoyées en continu, à 100 – 200 FCFA payés par Mobile Money.",
   '<strong>Un restaurant</strong> tenu par une coopérative ou par une structure publique, payé uniquement par Mobile Money pour que chaque franc soit traçable.',
   "<strong>De l'eau</strong> (forage), un éclairage solaire, un poste de premiers secours, un coin pour les enfants, et un parking pour 20 poids lourds.",
@@ -116,7 +117,7 @@ ${table(['Résultat par an', 'Bas', 'Central', 'Haut'], [
 ])}
 ${fig('recettes.jpg', 'Recettes des aires comparées aux péages des bus', "Chiffre d'affaires et recette nette publique des aires, avec les seuls voyageurs des autocars. Bande bleue : ce que les autocars paient aux péages par an (9 barrières, 6 500 à 13 000 FCFA chacune).")}
 <p>Ces chiffres ne comptent que les voyageurs des autocars. Les poids lourds, les voitures et les minibus s'y ajouteraient, mais personne ne publie leur nombre. Avec les seuls bus, les voyageurs dépenseraient aux aires à peu près autant que les autocars paient aux péages.</p>
-<p><strong>Emplois.</strong> Environ 76 emplois par grande aire (12 pour les toilettes, 12 en restauration, 40 aux étals, 6 pour la sécurité, 3 pour l'entretien, 3 à la caisse) et 21 par halte. Cela fait environ <strong>600 emplois directs</strong>, dont 345 places d'étals. Beaucoup de ces vendeuses travaillent déjà au bord de la route : l'aire leur donne un abri, de la sécurité et des clients réguliers.</p>
+<p><strong>Emplois.</strong> Environ 76 emplois par grande aire (12 pour les toilettes, 12 en restauration, 40 vendeuses sur le quai et au supermarché du village, 6 pour la sécurité, 3 pour l'entretien, 3 à la caisse) et 21 par halte. Cela fait environ <strong>600 emplois directs</strong>, dont 345 places d'étals. Beaucoup de ces vendeuses travaillent déjà au bord de la route : l'aire leur donne un abri, de la sécurité et des clients réguliers.</p>
 <p><strong>Combien de temps pour construire ?</strong> Ce sont des bâtiments simples, de plain-pied : toilettes, étals couverts, petit restaurant, forage et panneaux solaires. Nos estimations, en ordres de grandeur :</p>
 ${table(['Étape', 'Durée estimée'], [
   ["Études, choix des terrains, accord des villages et des communes, accord de LCR sur les accès, appel d'offres", '6 à 12 mois'],
