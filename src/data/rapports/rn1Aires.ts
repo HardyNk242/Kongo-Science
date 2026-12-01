@@ -66,12 +66,21 @@ ${liste([
   'Trans Congo : décrit dans des guides de 2026, avec 2 à 4 départs par jour, surtout entre 5 h et 8 h ;',
   'Alima : listé, mais sans information vérifiable.',
 ])}
-<p>Pendant ses trajets, Hardy Nkodia compte jusqu'à une vingtaine d'autocars croisés. Nous avons simulé 4 000 trajets en supposant des départs surtout entre 5 h et 8 h 30 et 7 à 10 heures de route. Comme presque tous les bus roulent de jour, un voyageur croise presque tous ceux qui roulent dans l'autre sens. <strong>Vingt bus croisés correspondent donc à environ 20 départs par jour et par sens.</strong> Avec 50 places remplies à 80 %, cela fait environ 1 600 voyageurs par jour, soit 580 000 par an. Au milieu du trajet, on attend jusqu'à 8 ou 9 bus par heure au moment de la pointe : une grande aire a besoin de 8 quais.</p>
+<p>Aucune compagnie ne publie la taille de sa flotte. Océan du Nord aurait acheté 20 nouveaux autocars Yutong pour cette ligne (publications TikTok, non vérifiées). Trans Bony se présente comme la deuxième compagnie interurbaine du pays, avec 39 agences dans 19 villes. Ces deux compagnies desservent aussi Ouesso, Oyo, Owando ou le Cameroun : leur flotte ne roule pas seulement sur la RN1.</p>
+<p><strong>Première estimation, par les flottes.</strong> Nous avons supposé 10 à 40 bus par compagnie (20 en moyenne), dont 30 à 60 % sur Brazzaville – Pointe-Noire et 50 à 80 % en route un jour donné, à raison d'un trajet par jour.</p>
+${table(['Compagnies', 'Flotte totale', 'Départs par sens et par jour (fourchette probable)', 'Valeur la plus probable'], [
+  ['5', '≈ 100 bus', '11 à 18', '14'],
+  ['6', '≈ 120', '14 à 22', '17'],
+  ['<strong>7</strong>', '≈ 140', '16 à 25', '<strong>20</strong>'],
+  ['8', '≈ 160', '19 à 28', '23'],
+])}
+<p><strong>Deuxième estimation, par l'observation.</strong> Pendant ses trajets, Hardy Nkodia compte jusqu'à une vingtaine d'autocars croisés. Nous avons simulé 4 000 trajets en supposant des départs surtout entre 5 h et 8 h 30 et 7 à 10 heures de route. Comme presque tous les bus roulent de jour, un voyageur croise presque tous ceux qui roulent dans l'autre sens. <strong>Vingt bus croisés correspondent donc à environ 20 départs par jour et par sens</strong>, comme dans l'estimation par les 7 compagnies identifiées. Avec 50 places remplies à 80 %, cela fait environ 1 600 voyageurs par jour, soit 580 000 par an. Au milieu du trajet, on attend jusqu'à 8 ou 9 bus par heure au moment de la pointe : une grande aire a besoin de 8 quais.</p>
 <p><strong>Combien de fois l'envie revient-elle pendant le trajet ?</strong> D'après le NHS, un adulte en bonne santé urine 4 à 7 fois en 24 heures, presque toujours pendant la journée. La vessie contient 300 à 600 mL, et l'envie se fait sentir vers la moitié. Cela fait <strong>une envie toutes les 2 h 30 à 4 heures</strong> environ, donc 2 à 4 fois pendant un trajet de 8 à 9 heures. Les enfants, les femmes enceintes, les personnes âgées et ceux qui boivent beaucoup par la chaleur y vont plus souvent. Dans un bus de 50 personnes, les envies ne tombent pas au même moment : il y a presque toujours quelqu'un qui doit y aller. Cela explique les trois ou quatre « arrêts pipi » observés. Sur toute la RN1, cela représente <strong>3 000 à 6 500 passages aux toilettes par jour</strong> avec les seuls voyageurs des autocars (1 600 voyageurs, 2 à 4 fois chacun). Ce chiffre recoupe notre hypothèse centrale : 3 arrêts, et 70 % des voyageurs qui vont aux toilettes à chaque arrêt.</p>
 
 <h3>5. Où placer les aires ?</h3>
 <p>Nous avons découpé la RN1 en points kilométriques (PK) à partir d'OpenStreetMap, de Kintélé (PK 0) à Mongo-Kamba (PK 547). Puis nous avons croisé ce tracé avec les villages du SIG Geocongo et les mesures de réseau mobile d'Ookla. Nous proposons deux niveaux :</p>
 ${liste([
+  "<strong>Priorité aux villes-étapes.</strong> Trans Bony a déjà des agences à Mindouli, Loutété, Bouansa, Madingou, Nkayi, Loudima et Dolisie : les bus s'y arrêtent déjà. Les aires y sont plus faciles à installer, sur un terrain municipal, hors de la concession.",
   "<strong>6 grandes aires de services</strong>, à peu près toutes les 1 h 15 de route, pour le repas : Kaounga Moutsila – Ngatoko (PK 110, au milieu des 125 km sans ville entre Yié et Mindouli), Mindouli (PK 182), Madingou (PK 285), Loudima (PK 345), Mvouti (PK 426, avant la descente du Mayombe, pour le contrôle des freins) et Malélé (PK 495).",
   '<strong>7 haltes sanitaires</strong> entre les grandes aires, toutes les 40 minutes environ : Yié, Kinimbi – Nko, Loutété, Nkayi, Dolisie, Kibangou et Hinda.',
 ])}
@@ -109,8 +118,18 @@ ${fig('recettes.jpg', 'Recettes des aires comparées aux péages des bus', "Chif
 <p>Ces chiffres ne comptent que les voyageurs des autocars. Les poids lourds, les voitures et les minibus s'y ajouteraient, mais personne ne publie leur nombre. Avec les seuls bus, les voyageurs dépenseraient aux aires à peu près autant que les autocars paient aux péages.</p>
 <p><strong>Emplois.</strong> Environ 76 emplois par grande aire (12 pour les toilettes, 12 en restauration, 40 aux étals, 6 pour la sécurité, 3 pour l'entretien, 3 à la caisse) et 21 par halte. Cela fait environ <strong>600 emplois directs</strong>, dont 345 places d'étals. Beaucoup de ces vendeuses travaillent déjà au bord de la route : l'aire leur donne un abri, de la sécurité et des clients réguliers.</p>
 
-<h3>8. L'État peut-il passer de 15 % à 100 % ?</h3>
-<p>Pas avec les aires seules. La recette publique nette des aires serait de 0,1 à 0,6 milliard de FCFA par an. Racheter les 85 % de CSCEC et d'Egis, ou mettre fin au contrat avant terme, coûterait une indemnité calculée sur les recettes futures des péages (art. 56). Ces recettes viennent surtout des camions et ne sont pas publiées. À titre d'illustration seulement : si ces 85 % valaient 10 milliards de FCFA, il faudrait 18 à 110 ans de bénéfices des aires pour les payer.</p>
+<h3>8. Comment l'État peut gagner</h3>
+<p>L'État ne peut pas construire sur la route ni dans sa bande de 5 m sans l'accord de LCR. Mais LCR ne contrôle que cette bande. <strong>Tout le reste appartient à l'État, aux communes et aux villages, et c'est l'État qui délivre les licences de transport.</strong> Ses leviers sont donc ailleurs :</p>
+<ol style="list-style:decimal;padding-left:1.6rem;margin:0 0 2rem">
+<li style="margin-bottom:.7rem"><strong>Construire derrière la bande de 5 m</strong>, sur un terrain communal, avec une simple bretelle d'accès. Seul ce raccordement se négocie avec LCR.</li>
+<li style="margin-bottom:.7rem"><strong>Placer les aires dans les villes-étapes</strong> (Mindouli, Madingou, Nkayi, Loudima…), sur un terrain municipal, là où les bus s'arrêtent déjà.</li>
+<li style="margin-bottom:.7rem"><strong>Utiliser la licence de transport</strong>, le levier le plus fort. Pour la sécurité des voyageurs, le ministère des Transports peut imposer aux autocars de ne s'arrêter qu'aux aires agréées, et interdire les arrêts en rase campagne. Les clients sont alors garantis, quel que soit le propriétaire de la route.</li>
+<li style="margin-bottom:.7rem"><strong>Faire de LCR un partenaire.</strong> L'article 22 permet à LCR de confier l'exploitation des aires à un autre exploitant. Une société publique, ou des coopératives communales, peuvent l'être après mise en concurrence.</li>
+<li style="margin-bottom:.7rem"><strong>Utiliser ses deux sièges</strong> : ses 15 % au conseil d'administration de LCR, et la révision du plan d'affaires (art. 42.2). Il peut y faire inscrire les aires et exiger la transparence sur la redevance qu'il touche déjà.</li>
+<li style="margin-bottom:.7rem"><strong>Encaisser par Mobile Money.</strong> LCR est exonérée de TVA sur ses achats ; les commerces d'une aire hors concession, non. Chaque vente devient traçable : taxes, patentes, loyers et emplois reviennent à l'État et aux communes.</li>
+</ol>
+<p><strong>En résumé : l'État n'a pas besoin du bord de la route, il a besoin des voyageurs.</strong> Et les voyageurs, il les contrôle par la licence de transport.</p>
+<p><strong>Et passer de 15 % à 100 % de la concession ?</strong> Pas avec les aires seules. La recette publique nette des aires serait de 0,1 à 0,6 milliard de FCFA par an. Racheter les 85 % de CSCEC et d'Egis, ou mettre fin au contrat avant terme, coûterait une indemnité calculée sur les recettes futures des péages (art. 56). Ces recettes viennent surtout des camions et ne sont pas publiées. À titre d'illustration seulement : si ces 85 % valaient 10 milliards de FCFA, il faudrait 18 à 110 ans de bénéfices des aires pour les payer.</p>
 <p>La bonne cible est ailleurs : <strong>que l'État, les communes et les villages possèdent 100 % des aires</strong>, construites hors de l'emprise de la route. C'est une activité nouvelle, que la convention ne confie pas d'office à LCR. L'État peut aussi exiger plus de transparence sur la redevance prévue à l'article 42, qu'il touche déjà en principe.</p>
 
 <h3>9. Une leçon de Corée du Sud</h3>
@@ -147,6 +166,7 @@ ${liste([
   'Konong TV (Facebook), 19 novembre 2026 : toilettes à bord d\'un autocar. Vidéo d\'autocars sur la RN1 : BrazzaNews (Facebook).',
   'Agence Ecofin ; Caisse des Dépôts : concession de la RN1 à LCR (CSCEC 70 %, Egis 15 %, État 15 %).',
   "Océan du Nord (site officiel) ; Touritouri (plateforme de réservation) ; Nzoko Transport (site) ; guides Trans Congo 2026.",
+  'Trans Bony Voyages, page des agences (2026) ; Tribune Eco, 6 mars 2026 (partenariat Trans Bony – Mobile Money Congo) ; Océan du Nord, site officiel et publications TikTok.',
   'Asia Business Daily : 1er mai 2024 (236 aires de repos) ; 9 juillet 2026 (société publique de gestion des aires).',
   'Données : © contributeurs OpenStreetMap (ODbL), itinéraire OSRM ; villages : SIG Geocongo ; réseau mobile : Ookla Open Data, 3e trimestre 2026 (CC BY-NC-SA 4.0).',
 ])}
