@@ -117,6 +117,15 @@ ${table(['Résultat par an', 'Bas', 'Central', 'Haut'], [
 ${fig('recettes.jpg', 'Recettes des aires comparées aux péages des bus', "Chiffre d'affaires et recette nette publique des aires, avec les seuls voyageurs des autocars. Bande bleue : ce que les autocars paient aux péages par an (9 barrières, 6 500 à 13 000 FCFA chacune).")}
 <p>Ces chiffres ne comptent que les voyageurs des autocars. Les poids lourds, les voitures et les minibus s'y ajouteraient, mais personne ne publie leur nombre. Avec les seuls bus, les voyageurs dépenseraient aux aires à peu près autant que les autocars paient aux péages.</p>
 <p><strong>Emplois.</strong> Environ 76 emplois par grande aire (12 pour les toilettes, 12 en restauration, 40 aux étals, 6 pour la sécurité, 3 pour l'entretien, 3 à la caisse) et 21 par halte. Cela fait environ <strong>600 emplois directs</strong>, dont 345 places d'étals. Beaucoup de ces vendeuses travaillent déjà au bord de la route : l'aire leur donne un abri, de la sécurité et des clients réguliers.</p>
+<p><strong>Combien de temps pour construire ?</strong> Ce sont des bâtiments simples, de plain-pied : toilettes, étals couverts, petit restaurant, forage et panneaux solaires. Nos estimations, en ordres de grandeur :</p>
+${table(['Étape', 'Durée estimée'], [
+  ["Études, choix des terrains, accord des villages et des communes, accord de LCR sur les accès, appel d'offres", '6 à 12 mois'],
+  ['Construction d'une halte sanitaire (toilettes, étals, forage, solaire)', '3 à 4 mois'],
+  ['Construction d'une grande aire (voie des bus, bâtiments, parking poids lourds)', '8 à 12 mois'],
+  ['Phase pilote : 1 grande aire (Madingou, réseau mobile confirmé) et 2 haltes', 'en service 1 an et demi à 2 ans après la décision'],
+  ['Réseau complet de 13 aires, par lots', '3 à 4 ans'],
+])}
+${note("Durées hors saison des pluies et sans retard de financement. Ce ne sont pas des plannings de chantier : elles servent à fixer l'ordre de grandeur.")}
 
 <h3>8. Comment l'État peut gagner</h3>
 <p>L'État ne peut pas construire sur la route ni dans sa bande de 5 m sans l'accord de LCR. Mais LCR ne contrôle que cette bande. <strong>Tout le reste appartient à l'État, aux communes et aux villages, et c'est l'État qui délivre les licences de transport.</strong> Ses leviers sont donc ailleurs :</p>
