@@ -121,8 +121,8 @@ ${fig('recettes.jpg', 'Recettes des aires comparées aux péages des bus', "Chif
 <p><strong>Combien de temps pour construire ?</strong> Ce sont des bâtiments simples, de plain-pied : toilettes, étals couverts, petit restaurant, forage et panneaux solaires. Nos estimations, en ordres de grandeur :</p>
 ${table(['Étape', 'Durée estimée'], [
   ["Études, choix des terrains, accord des villages et des communes, accord de LCR sur les accès, appel d'offres", '6 à 12 mois'],
-  ['Construction d'une halte sanitaire (toilettes, étals, forage, solaire)', '3 à 4 mois'],
-  ['Construction d'une grande aire (voie des bus, bâtiments, parking poids lourds)', '8 à 12 mois'],
+  ["Construction d'une halte sanitaire (toilettes, quai, forage, solaire)", '3 à 4 mois'],
+  ["Construction d'une grande aire (voie des bus, bâtiments, parking poids lourds)", '8 à 12 mois'],
   ['Phase pilote : 1 grande aire (Madingou, réseau mobile confirmé) et 2 haltes', 'en service 1 an et demi à 2 ans après la décision'],
   ['Réseau complet de 13 aires, par lots', '3 à 4 ans'],
 ])}
