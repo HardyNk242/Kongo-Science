@@ -3,12 +3,14 @@ import { RAPPORT_ROUTES_BRAZZAVILLE } from './rapports/routesBrazzaville';
 import { RAPPORT_ROUTES_POINTE_NOIRE } from './rapports/routesPointeNoire';
 import { RAPPORT_OR_ELOGO } from './rapports/orElogo';
 import { RAPPORT_RN1_AIRES } from './rapports/rn1Aires';
+import { RAPPORT_CARTE_CONGO } from './rapports/carteCongo';
 
 // --- IMPORT DES IMAGES ---
 import arseneImg from '../assets/arsenenganaloango.png';
 
 // --- ARTICLES ---
 export const ARTICLES: Article[] = [
+  RAPPORT_CARTE_CONGO,
   RAPPORT_RN1_AIRES,
   RAPPORT_OR_ELOGO,
   RAPPORT_ROUTES_POINTE_NOIRE,
